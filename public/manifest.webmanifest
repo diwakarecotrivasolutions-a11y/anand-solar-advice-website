@@ -1,0 +1,17 @@
+{
+  "name": "ANAND SOLAR ADVICE",
+  "short_name": "Anand Solar",
+  "description": "Solar installation, consultation, cleaning and price calculator in Bihar.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b3d91",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

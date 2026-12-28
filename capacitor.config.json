@@ -1,0 +1,6 @@
+{
+  "appId": "in.anandsolaradvice.app",
+  "appName": "ANAND SOLAR ADVICE",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
