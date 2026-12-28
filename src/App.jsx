@@ -248,12 +248,12 @@ function App() {
             <article>
               <div className="rate-head"><Grid2X2 /><span>On-Grid</span></div>
               <table><tbody>
-                <tr><td>Domestic Standard</td><td>₹80,000/kW</td></tr>
-                <tr><td>Domestic Premium</td><td>₹90,000/kW</td></tr>
-                <tr><td>Commercial Standard</td><td>₹67,000/kW</td></tr>
-                <tr><td>MW Standard</td><td>₹55,000/kW</td></tr>
+                <tr><td>Residential Standard</td><td>₹70,000/kW</td></tr>
+                <tr><td>Residential Premium</td><td>₹80,000/kW</td></tr>
+                <tr><td>Commercial Standard</td><td>₹70,000/kW</td></tr>
+                <tr><td>MW Standard</td><td>₹80,000/kW</td></tr>
               </tbody></table>
-              <small>All on-grid rates include ₹5,000/kW discount.</small>
+              <small>All on-grid rates include ₹0/kW discount.</small>
             </article>
             <article>
               <div className="rate-head"><BatteryCharging /><span>Hybrid</span></div>
@@ -266,8 +266,8 @@ function App() {
             <article>
               <div className="rate-head"><Sun /><span>Off-Grid</span></div>
               <table><tbody>
-                <tr><td>Standard</td><td>₹1,50,000/kW</td></tr>
-                <tr><td>Premium</td><td>₹1,80,000/kW</td></tr>
+                <tr><td>Standard</td><td>₹1,10,000/kW</td></tr>
+                <tr><td>Premium</td><td>₹1,30,000/kW</td></tr>
               </tbody></table>
               <small>Complete independent power solution.</small>
             </article>
