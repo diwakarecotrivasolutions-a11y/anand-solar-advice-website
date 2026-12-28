@@ -60,13 +60,13 @@ function App() {
     if (systemType === 'Hybrid') {
       perKw = quality === 'Standard' ? 120000 : 140000
     } else if (systemType === 'Off-Grid') {
-      perKw = quality === 'Standard' ? 150000 : 180000
+      perKw = quality === 'Standard' ? 110000 : 130000
     } else if (kw >= 500 || customerType === 'Commercial' && kw >= 11) {
       perKw = kw >= 500
-        ? (quality === 'Standard' ? 55000 : 63000)
-        : (quality === 'Standard' ? 67000 : 77000)
+        ? (quality === 'Standard' ? 70000 : 80000)
+        : (quality === 'Standard' ? 70000 : 80000)
     } else {
-      perKw = quality === 'Standard' ? 80000 : 90000
+      perKw = quality === 'Standard' ? 70000 : 80000
     }
 
     return {
