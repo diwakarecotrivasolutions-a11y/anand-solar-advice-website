@@ -212,7 +212,8 @@ function App() {
               <div className="estimate-stats">
                 <div><Zap /><span><small>Annual Units</small><strong>{Math.round(estimate.production * 365).toLocaleString('en-IN')} kWh</strong></span></div>
                 <div><Grid2X2 /><span><small>Roof Area</small><strong>{Math.round(estimate.roof)} sq. ft.</strong></span></div>
-              
+              </div>
+              <button className="btn estimate-btn" onClick={() => openWhatsApp(`Namaste! I got an estimate of ${formatINR(estimate.total)} for a ${capacity} ${unit} ${systemType} solar system in ${district}. Please share more details.`)}>
               <div style={{ display: 'grid', gap: '10px', marginTop: '14px', marginBottom: '12px' }}>
   <input
     type="text"
@@ -390,15 +391,4 @@ function App() {
             <div className="login-icon"><UserRound /></div>
             <h3>Customer Login</h3>
             <p>Enter your details to continue</p>
-            <form onSubmit={(e) => { e.preventDefault(); setLoginOpen(false); alert('Login request received. This demo stores no credentials.') }}>
-              <label>Phone Number<input type="tel" placeholder="+91 98765 43210" required /></label>
-              <button className="btn primary" type="submit">Continue</button>
-            </form>
-          </div>
-        </div>
-      )}
-    </div>
-  )
-}
-
-export default App
+            <form onSubmit={(e) => { e.preventDefa
