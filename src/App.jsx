@@ -213,7 +213,6 @@ function App() {
                 <div><Zap /><span><small>Annual Units</small><strong>{Math.round(estimate.production * 365).toLocaleString('en-IN')} kWh</strong></span></div>
                 <div><Grid2X2 /><span><small>Roof Area</small><strong>{Math.round(estimate.roof)} sq. ft.</strong></span></div>
               </div>
-              <button className="btn estimate-btn" onClick={() => openWhatsApp(`Namaste! I got an estimate of ${formatINR(estimate.total)} for a ${capacity} ${unit} ${systemType} solar system in ${district}. Please share more details.`)}>
               <div style={{ display: 'grid', gap: '10px', marginTop: '14px', marginBottom: '12px' }}>
   <input
     type="text"
