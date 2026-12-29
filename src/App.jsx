@@ -212,7 +212,7 @@ function App() {
               <div className="estimate-stats">
                 <div><Zap /><span><small>Annual Units</small><strong>{Math.round(estimate.production * 365).toLocaleString('en-IN')} kWh</strong></span></div>
                 <div><Grid2X2 /><span><small>Roof Area</small><strong>{Math.round(estimate.roof)} sq. ft.</strong></span></div>
-              </div>
+              
               <div style={{ display: 'grid', gap: '10px', marginTop: '14px', marginBottom: '12px' }}>
   <input
     type="text"
