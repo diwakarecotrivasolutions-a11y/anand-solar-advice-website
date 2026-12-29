@@ -391,4 +391,12 @@ function App() {
             <div className="login-icon"><UserRound /></div>
             <h3>Customer Login</h3>
             <p>Enter your details to continue</p>
-            <form onSubmit={(e) => { e.preventDefa
+            <form onSubmit={(e) => { e.preventDefault(); }}>
+             {/*  */}
+              </form>
+            </div>
+          </div>
+      )}
+    </div>
+  );
+         }
