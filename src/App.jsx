@@ -50,6 +50,9 @@ function App() {
   const [quality, setQuality] = useState('Standard')
   const [customerType, setCustomerType] = useState('Domestic')
   const [district, setDistrict] = useState('Arrah')
+  const [customerName, setCustomerName] = useState('')
+  const [customerPhone, setCustomerPhone] = useState('')
+  const [customerAddress, setCustomerAddress] = useState('')
   const [loginOpen, setLoginOpen] = useState(false)
 
   const estimate = useMemo(() => {
@@ -211,7 +214,44 @@ function App() {
                 <div><Grid2X2 /><span><small>Roof Area</small><strong>{Math.round(estimate.roof)} sq. ft.</strong></span></div>
               </div>
               <button className="btn estimate-btn" onClick={() => openWhatsApp(`Namaste! I got an estimate of ${formatINR(estimate.total)} for a ${capacity} ${unit} ${systemType} solar system in ${district}. Please share more details.`)}>
-                <MessageCircle size={19} /> Get Exact Quote
+              <div style={{ display: 'grid', gap: '10px', marginTop: '14px', marginBottom: '12px' }}>
+  <input
+    type="text"
+    placeholder="आपका पूरा नाम (Full Name) *"
+    value={customerName}
+    onChange={(e) => setCustomerName(e.target.value)}
+    style={{ padding: '10px 12px', borderRadius: '8px', border: '1px solid #cbd5e1', fontSize: '14px', width: '100%' }}
+  />
+  <input
+    type="tel"
+    placeholder="मोबाइल नंबर (Mobile Number) *"
+    value={customerPhone}
+    onChange={(e) => setCustomerPhone(e.target.value)}
+    style={{ padding: '10px 12px', borderRadius: '8px', border: '1px solid #cbd5e1', fontSize: '14px', width: '100%' }}
+  />
+  <input
+    type="text"
+    placeholder="पूरा पता / गाँव / शहर (Full Address) *"
+    value={customerAddress}
+    onChange={(e) => setCustomerAddress(e.target.value)}
+    style={{ padding: '10px 12px', borderRadius: '8px', border: '1px solid #cbd5e1', fontSize: '14px', width: '100%' }}
+  />
+</div>
+<button
+  type="button"
+  className="estimate-btn"
+  onClick={() => {
+    if (!customerName.trim() || !customerPhone.trim() || !customerAddress.trim()) {
+      alert('कृपया कोटेशन के लिए अपना नाम, मोबाइल नंबर और पूरा पता भरें।')
+      return
+    }
+    const msg = `Namaste ANAND SOLAR ADVICE!\n*Name:* ${customerName}\n*Mobile:* ${customerPhone}\n*Address:* ${customerAddress}, ${district}\n*System:* ${capacity} ${unit} ${systemType} (${quality} - ${customerType})\n*Estimated Cost:* ${formatINR(estimate.total)}\nPlease share more details.`
+    openWhatsApp(msg)
+  }}
+>
+  Get Exact Quote on WhatsApp
+</button> 
+         <MessageCircle size={19} /> Get Exact Quote
               </button>
               <small>*Approximate estimate. Final pricing depends on site survey.</small>
             </div>
